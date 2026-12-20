@@ -1,0 +1,32 @@
+{
+  "create_s": 1.917,
+  "sandbox_id": "sb-45bd09d843d3fde80e592c",
+  "write_exec_wall_s": 2.896,
+  "write_stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"files\\\": 2000, \\\"total_mib\\\": 240.3, \\\"inner_s\\\": 0.299}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+  "ls_wall_s": 1.606,
+  "ls_out": "{\"data\":{\"files\":[{\"name\":\"manifest.json\",\"size\":222,\"type\":\"file\"},{\"name\":\"ws\",\"size\":0,\"type\":\"dir\"}]},\"success\":true}",
+  "cp_manifest_wall_s": 1.164,
+  "cp_out": "{\"data\":{\"bytes\":222,\"empty\":false},\"success\":true}",
+  "manifest": {
+    "files": 2000,
+    "total_bytes": 252008000,
+    "samples": [
+      {
+        "i": 0,
+        "sha256": "7cbfceb50ab9e1c8"
+      },
+      {
+        "i": 500,
+        "sha256": "6dd9eee633b41b93"
+      },
+      {
+        "i": 1000,
+        "sha256": "83ff2e29f0b8b564"
+      },
+      {
+        "i": 1500,
+        "sha256": "78b463c7eafaf13b"
+      }
+    ]
+  }
+}
